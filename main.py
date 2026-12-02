@@ -42,6 +42,9 @@ def save_line(line, out_dir):
 def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     save_line(LAST_WORDS, out_dir)
+    # Say what was written, so a run's output shows the entry itself.
+    print(LAST_WORDS)
+    print("(%d characters)" % len(LAST_WORDS))
 
 
 if __name__ == "__main__":
